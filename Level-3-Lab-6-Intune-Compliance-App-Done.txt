@@ -1,0 +1,35 @@
+LEVEL 3 LAB 6 DONE
+Intune compliance and app assignment
+December 19, 2026
+
+Pretend 15 managed laptops could not open
+company files and missed a new company app.
+
+What Tammie checked:
+- Started with ls.
+- Read the ticket.
+- Intune: enrolled, last sync 9 days ago,
+  not compliant, encryption unfinished,
+  updates overdue.
+- Policy: app assigned to old user group,
+  not the new device group.
+
+Safe choice Tammie made:
+Sync, encrypt, update, restart, fix app group.
+No fake compliance. Firewall and Defender stayed on.
+
+Verified:
+- Devices synced
+- Encryption finished
+- Approved updates installed
+- Restart after saving work
+- App assigned and installed
+- Compliance COMPLIANT
+- Company files open
+
+Ticket note Tammie chose:
+Synced, encrypted, updated, app assigned, compliant.
+
+Half of the Level 3 labs are done.
+6 labs left. Lab 7 is next on her cue.
+Study practice, not a certificate or paid job experience.

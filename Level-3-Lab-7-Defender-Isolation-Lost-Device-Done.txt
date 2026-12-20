@@ -1,0 +1,32 @@
+LEVEL 3 LAB 7 DONE
+Defender isolation and lost device
+December 19, 2026
+
+Pretend Laptop A had active spreading malware.
+Pretend Laptop B was stolen.
+
+What Tammie checked:
+- Started with ls.
+- Read the ticket.
+- Defender: active malware, outside control server,
+  3 other laptops alerting, files not encrypted yet.
+- Lost device: stolen, encryption on, company data,
+  remote lock and selective wipe available,
+  sessions active.
+
+Safe choice Tammie made:
+Isolate A, lock and wipe B, revoke sessions,
+tell security. Evidence preserved.
+
+Verified:
+- Laptop A isolated
+- Other 3 laptops checked
+- Laptop B locked and company data wiped
+- Sessions revoked
+- Malware spread stopped
+
+Ticket note Tammie chose:
+Malware isolated, stolen laptop locked and wiped.
+
+5 Level 3 labs left. Lab 8 is next on her cue.
+Study practice, not a certificate or paid job experience.

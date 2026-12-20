@@ -1,0 +1,36 @@
+LEVEL 3 LAB 12 DONE
+Capstone security incident
+December 19, 2026
+
+Pretend major incident combined phishing,
+identity compromise, malware, payroll sharing,
+DLP, legal hold, evidence, and major-incident updates.
+
+What Tammie checked:
+- Started with ls.
+- Read the ticket.
+- Evidence: 100 recipients, 7 clicks, 2 passwords,
+  2 risky sign-ins, hidden forwarding rule,
+  active malware, payroll anyone-link, DLP block.
+- Timeline from 9:00 to 9:30 a.m., Priority 1.
+
+Safe choice Tammie made:
+Contain, preserve evidence, escalate, update.
+
+Verified:
+- Phishing purged, domains blocked
+- 2 accounts contained, sessions revoked
+- Hidden rule removed
+- Malware laptop isolated
+- Payroll folder payroll-team only
+- DLP and legal hold preserved
+- Security and managers told
+- Workers updated every 30 minutes
+- No passwords or codes asked for
+- Knowledge base article written
+
+Ticket note Tammie chose:
+Capstone contained, evidence preserved, security told, updates sent.
+
+ALL 12 LEVEL 3 LABS ARE DONE.
+Study practice, not a certificate or paid job experience.

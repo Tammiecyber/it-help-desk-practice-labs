@@ -1,0 +1,34 @@
+LEVEL 3 LAB 3 DONE
+Phishing scope
+December 19, 2026
+
+Pretend payroll phishing email was reported
+by one worker.
+
+What Tammie checked:
+- Started with ls.
+- Read the ticket.
+- Message trace: 100 recipients, 86 delivered,
+  14 in Junk, SPF/DKIM/DMARC all FAIL.
+- Click report: 7 clicked, 2 entered passwords,
+  2 risky sign-ins, 86 copies still in mailboxes.
+
+Safe choice Tammie made:
+Remove copies, block domains, contain 2 accounts.
+No link clicked, no reply to sender, no passwords
+or codes asked for, evidence preserved.
+
+Verified:
+- Phishing copies removed
+- Sender and link domains blocked
+- 2 exposed accounts contained
+- Sessions revoked
+- Workers warned
+- Security told
+- Headers and logs preserved
+
+Ticket note Tammie chose:
+Phishing purged, domains blocked, 2 accounts contained.
+
+9 Level 3 labs left. Lab 4 is next on her cue.
+Study practice, not a certificate or paid job experience.

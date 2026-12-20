@@ -1,0 +1,34 @@
+LEVEL 3 LAB 11 DONE
+Major incident lead, vendor escalation, knowledge base
+December 19, 2026
+
+Pretend card payments failed at all stores.
+Tammie was incident lead.
+
+What Tammie checked:
+- Started with ls.
+- Read the ticket.
+- Incident: all stores, cash working, internet working,
+  started after vendor update, error PAY-503,
+  Priority 1, updates every 30 minutes.
+- Vendor: known update bug, rollback approved,
+  safe logs needed, card data not needed.
+
+Safe choice Tammie made:
+Lead updates, cash workaround, escalate safely,
+test, write KB.
+
+Verified:
+- Updates every 30 minutes
+- Cash workaround used
+- Vendor rollback completed
+- Test store then all stores payments working
+- Knowledge base article written
+- Help desk team briefed
+- No card numbers sent
+
+Ticket note Tammie chose:
+Incident led, vendor rollback done, payments tested, KB written.
+
+1 Level 3 lab left. Lab 12 capstone is next on her cue.
+Study practice, not a certificate or paid job experience.

@@ -1,0 +1,34 @@
+ALL 12 LEVEL 3 LABS DONE
+December 19, 2026
+
+Tammie completed:
+1. Root cause: VPN update rollback
+2. Identity compromise containment
+3. Phishing scope investigation
+4. SPF, DKIM, DMARC mail flow
+5. VLAN, DHCP, DNS network fix
+6. Intune compliance and app assignment
+7. Defender isolation and lost device
+8. Server service, backup, recovery
+9. Cloud permissions, DLP, legal hold
+10. Vulnerability patching and hardening
+11. Major incident lead and vendor escalation
+12. Capstone security incident
+
+Also completed before the labs:
+- 24 Level 1 practice labs
+- 56 Level 2 tiny pieces
+- 12 Level 2 how-to labs
+- 8 Microsoft 365 screen-practice screens
+- 48 Level 3 tiny pieces
+
+Honest limit:
+This is study practice and proof of learning.
+It is not a certificate, paid IT job experience,
+or a guarantee of a Level 2 or Level 3 job.
+Best next job target remains Level 1 help desk
+asking for 0 to 2 years, while continuing to learn.
+
+Resume draft still needs Tammie's chosen email,
+phone, and any past work she wants included.
+No application has been made yet.

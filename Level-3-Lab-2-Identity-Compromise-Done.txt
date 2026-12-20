@@ -1,0 +1,38 @@
+LEVEL 3 LAB 2 DONE
+Identity compromise
+December 19, 2026
+
+Pretend Maya reported MFA prompts she did not
+start and a hidden forwarding rule she did not make.
+
+What Tammie checked:
+- Started with ls.
+- Read the ticket.
+- Sign-in log: Duluth sign-in, then another-country
+  sign-in 22 minutes later, unknown device, high risk,
+  impossible travel, leaked credentials.
+- Account changes: hidden outside forwarding rule,
+  unknown MFA phone, 3 active sessions.
+
+Safe choice Tammie made:
+Block, revoke sessions, remove rule and MFA,
+tell security.
+No password or MFA code was asked for.
+Evidence was preserved.
+
+Verified:
+- Account blocked
+- Sessions revoked
+- Hidden forwarding rule removed
+- Unknown MFA method removed
+- Maya reset password and MFA herself
+- Security told
+- Evidence preserved
+- Account not deleted
+- Safe sign-in after checks
+
+Ticket note Tammie chose:
+Account contained, rule and MFA removed, security told.
+
+10 Level 3 labs left. Lab 3 is next on her cue.
+Study practice, not a certificate or paid job experience.

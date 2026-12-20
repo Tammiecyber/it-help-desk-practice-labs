@@ -1,0 +1,33 @@
+LEVEL 3 LAB 4 DONE
+Email authentication and mail flow
+December 19, 2026
+
+Pretend invoices from a new billing service
+landed in Junk or bounced.
+
+What Tammie checked:
+- Started with ls.
+- Read the ticket.
+- Message trace: 240 sent, 61 Inbox, 169 Junk,
+  10 bounced for authentication failure.
+- DNS: new service missing from SPF, DKIM not
+  enabled, DMARC quarantine, alignment FAIL.
+- MX record was correct.
+
+Safe choice Tammie made:
+Add service to SPF, enable DKIM, test.
+Filtering stayed on. Customers were not told
+to allow all mail.
+
+Verified:
+- SPF PASS
+- DKIM PASS
+- DMARC PASS
+- Test invoice delivered to Inbox
+- DMARC reports monitored
+
+Ticket note Tammie chose:
+SPF and DKIM fixed, DMARC passes, test delivered.
+
+8 Level 3 labs left. Lab 5 is next on her cue.
+Study practice, not a certificate or paid job experience.

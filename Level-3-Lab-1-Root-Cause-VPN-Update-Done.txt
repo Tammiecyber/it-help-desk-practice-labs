@@ -1,0 +1,39 @@
+LEVEL 3 LAB 1 DONE
+Root cause: VPN update problem
+December 19, 2026
+
+Pretend problem: 20 pilot laptops lost VPN
+after the same approved update. Workers without
+the update could connect. Internet and email worked.
+
+What Tammie checked:
+- Started with ls.
+- Read the ticket.
+- Checked the timeline: failures began after
+  the 8:00 PM pilot update.
+- Checked the change log: update changed the
+  VPN driver, wider rollout was scheduled,
+  vendor advised pause and rollback.
+
+Safe choice Tammie made:
+Pause rollout, roll back pilot, update workers.
+No random software, passwords, codes, or
+firewall changes.
+
+Verified:
+- Rollout paused
+- Pilot VPN driver rolled back
+- VPN connects
+- Email works
+- Shared files open
+- Protection still on
+- Workers updated
+- Problem record opened
+- Knowledge article drafted
+- Wider rollout waits for fixed update
+
+Ticket note Tammie chose:
+Paused rollout, rolled back pilot, VPN verified.
+
+11 Level 3 labs left. Lab 2 is next on her cue.
+Study practice, not a certificate or paid job experience.

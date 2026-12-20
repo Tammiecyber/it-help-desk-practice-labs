@@ -1,0 +1,32 @@
+LEVEL 3 LAB 8 DONE
+Server service, backup, and recovery
+December 19, 2026
+
+Pretend shared file service stopped for 40 workers
+while the server still answered ping.
+
+What Tammie checked:
+- Started with ls.
+- Read the ticket.
+- Server: service stopped, disk full, 180 GB old
+  temporary logs, RAID degraded.
+- Backup: 3 copies, 2 storage kinds, 1 offsite,
+  last backup 1 hour ago, restore test passed,
+  RPO 1 hour, RTO 4 hours.
+
+Safe choice Tammie made:
+Clear temp logs, start service, replace disk,
+test restore. Company files were not deleted.
+
+Verified:
+- Service running, shared files open
+- Failed disk replacement started
+- Sample restore passed
+- RPO and RTO met
+- Disk monitoring added
+
+Ticket note Tammie chose:
+Service restored, disk replacing, restore tested.
+
+4 Level 3 labs left. Lab 9 is next on her cue.
+Study practice, not a certificate or paid job experience.

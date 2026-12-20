@@ -1,0 +1,31 @@
+LEVEL 3 LAB 5 DONE
+Network VLAN, DHCP, and DNS
+December 19, 2026
+
+Pretend 30 new laptops reached the internet
+but could not open company files.
+
+What Tammie checked:
+- Started with ls.
+- Read the ticket.
+- Network checks: new laptops were on Guest VLAN
+  192.168.50.x instead of Company 192.168.10.0/24.
+- DHCP/DNS: only 4 company addresses free for
+  30 laptops; DNS was guest DNS, not 192.168.10.6.
+
+Safe choice Tammie made:
+Move ports, expand DHCP, renew, verify separation.
+Guest and payroll stayed separate. Firewall stayed on.
+
+Verified:
+- Company VLAN ports
+- Expanded DHCP scope
+- Company IP and DNS
+- Company files and internet work
+- Guest not on payroll network
+
+Ticket note Tammie chose:
+Company VLAN and DHCP fixed, files verified.
+
+7 Level 3 labs left. Lab 6 is next on her cue.
+Study practice, not a certificate or paid job experience.

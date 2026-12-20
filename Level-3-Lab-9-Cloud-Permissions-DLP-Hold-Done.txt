@@ -1,0 +1,33 @@
+LEVEL 3 LAB 9 DONE
+Cloud permissions, DLP, retention, legal hold
+December 19, 2026
+
+Pretend payroll folder was shared by anyone link.
+DLP blocked an outside send. Legal hold was on.
+
+What Tammie checked:
+- Started with ls.
+- Read the ticket.
+- Sharing audit: anyone link, payroll team only
+  should have access, 2 unknown outside views,
+  0 downloads, audit log preserved.
+- DLP/hold: outside delivery blocked, legal hold on,
+  7-year retention, deletion request received.
+
+Safe choice Tammie made:
+Remove link, payroll only, keep hold and DLP.
+No held records deleted.
+
+Verified:
+- Anyone link removed
+- Payroll team access only
+- DLP on, outside delivery blocked
+- Legal hold and retention preserved
+- Audit log preserved
+- Security and legal told
+
+Ticket note Tammie chose:
+Payroll access tightened, hold and DLP preserved.
+
+3 Level 3 labs left. Lab 10 is next on her cue.
+Study practice, not a certificate or paid job experience.

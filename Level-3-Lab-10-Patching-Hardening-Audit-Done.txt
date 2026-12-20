@@ -1,0 +1,30 @@
+LEVEL 3 LAB 10 DONE
+Vulnerability patching, hardening, audit logs
+December 19, 2026
+
+Pretend scan found critical holes and missing logs.
+
+What Tammie checked:
+- Started with ls.
+- Read the ticket.
+- Scan: critical browser hole on 80 laptops,
+  critical server hole, exploit known, pilot ready.
+- Hardening: everyone local admin, USB allowed,
+  30-minute screen lock, audit logs off.
+
+Safe choice Tammie made:
+Pilot patch, then all, harden, audit on, rescan.
+
+Verified:
+- Pilot tested, all critical patches installed
+- Server patched after backup
+- Daily local admin removed
+- USB storage blocked, 10-minute screen lock
+- Audit logs on
+- Rescan: no critical holes
+
+Ticket note Tammie chose:
+Critical patches done, hardened, audit on, rescan clean.
+
+2 Level 3 labs left. Lab 11 is next on her cue.
+Study practice, not a certificate or paid job experience.
