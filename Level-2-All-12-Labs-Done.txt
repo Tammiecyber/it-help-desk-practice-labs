@@ -1,0 +1,31 @@
+ALL 12 LEVEL 2 HOW-TO LABS DONE
+December 19, 2026
+
+Tammie completed:
+1. Read a sign-in log
+2. Stop a stolen or leaving worker's account
+3. Check groups and permissions
+4. Check a Microsoft 365 license and shared mailbox
+5. Trace email and check quarantine
+6. Fix sharing, version history, or a deleted file
+7. Check a managed laptop, compliance, and updates
+8. Work through IP, DNS, DHCP, gateway, and ping
+9. Read Event Viewer and check a service or driver
+10. Check slow computer, disk space, and user profile
+11. Use safe PowerShell looking commands and test a script
+12. Handle an outage, priority, SLA, and escalation
+
+Also done:
+- 24 Level 1 practice labs
+- 56 Level 2 study pieces
+- All 8 Microsoft 365 screen-practice screens
+
+This is honest practice training.
+It is not a certificate and not paid job experience.
+It does not by itself make Tammie a Level 2 worker.
+Her best first job aim is still a Level 1 help-desk
+or tech-support job asking for 0 to 2 years.
+
+Next choices are Tammie's:
+finish choosing resume details, look at realistic
+Level 1 jobs, start Level 3 study pieces, or rest.

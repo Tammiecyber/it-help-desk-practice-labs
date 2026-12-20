@@ -1,0 +1,48 @@
+MICROSOFT 365 SCREEN PRACTICE DONE
+All 8 screens
+December 18, 2026
+
+1. Outlook
+Search, then check Junk Email for a
+missing expected email.
+
+2. Teams
+Post a whole-team announcement in
+the team channel.
+
+3. OneDrive and SharePoint
+A team schedule belongs in SharePoint
+team files.
+
+4. Microsoft 365 admin center
+Start in Users for a new worker's
+account and license check.
+
+5. Users > Active users
+After identity is checked, use
+Reset password. Never ask for a password.
+
+6. Licenses
+If Sam can sign in but has no email or
+Teams, check Sam's assigned license.
+
+7. Shared mailbox
+Use a shared mailbox for the Front Desk
+team inbox. No shared password.
+
+8. Sharing and permissions
+For a private payroll file, use
+Specific people, view only.
+
+All 8 screens done.
+Next study step: Level 2 Lab 7.
+Job step discussed: make a simple honest
+resume and start a few Level 1 applications
+while continuing labs. No application has
+been made yet.
+
+This was free, text-only study practice.
+It is not a Microsoft certificate and not
+job experience. A hiring company gives the
+work account, license, permissions, and
+training on its exact screens.

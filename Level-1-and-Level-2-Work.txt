@@ -1,0 +1,52 @@
+LEVEL 1 AND LEVEL 2 PRACTICE WORK
+Tammie Hanson - December 2026
+
+LEVEL 1 - 24 PRACTICE LABS
+12 question-and-answer labs and 12 hands-on pretend labs:
+1. Scam email check
+2. Weak password
+3. Who can see a file
+4. Taking a support ticket
+5. Locked account
+6. Sign-in code safety
+7. Email will not send
+8. Wi-Fi or internet problem
+9. Printer problem
+10. Slow computer or program
+11. Approved updates and installs
+12. Ticket notes and escalation
+
+LEVEL 2 - 56 STUDY PIECES
+Groups, permissions, admin accounts, worker leaving, sign-in logs,
+stolen accounts, sign-in rules, hidden email rules, licenses,
+shared mailboxes, message trace, quarantine, OneDrive, SharePoint,
+sharing links, version history, recycle bin, managed computers,
+compliance, BitLocker, update rings, suspicious computers, VPN,
+DNS, DHCP, gateway, ping, firewall, certificates, Event Viewer,
+services, drivers, user profiles, disk space, Task Manager,
+backup before repair, Safe Mode, blue screen, hardware tests,
+Group Policy, remote support, program repair, PowerShell,
+script testing, MFA reset, lost laptop, new laptop setup,
+weak Wi-Fi, cable/switch port, IP conflict, service outage,
+knowledge base, root cause, priority, SLA, escalation notes.
+
+LEVEL 2 - 12 HOW-TO LABS
+1. Sign-in log investigation
+2. Stop a stolen or leaving worker account
+3. Groups and permissions
+4. Microsoft 365 license and shared mailbox
+5. Email trace and quarantine
+6. Deleted file restore and sharing check
+7. Managed laptop compliance and updates
+8. IP, DNS, DHCP, gateway, and ping
+9. Event Viewer, service, and driver
+10. Slow computer, disk space, and profile
+11. Safe PowerShell and script test
+12. Outage priority, SLA, and escalation
+
+MICROSOFT 365 - 8 SCREEN-PRACTICE SCREENS
+Outlook, Teams, OneDrive and SharePoint, admin center,
+Active users, Licenses, Shared mailbox, Sharing and permissions.
+
+Practice training only. Not paid IT job experience or a certificate.
+No real accounts, passwords, codes, or private information used.
