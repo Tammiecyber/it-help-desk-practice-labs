@@ -1,11 +1,8 @@
 # IT Help Desk Practice Labs
 
-Practice labs completed by Tammie Hanson while studying for entry-level
-IT help desk and tech support work.
+Practice labs completed by Tammie Hanson while studying for entry-level IT help desk and tech support work.
 
-These are pretend training exercises, not paid job experience and not
-a certificate. No real accounts, passwords, codes, customer data, or
-private company information were used.
+These are pretend training exercises, not paid job experience and not a certificate. No real accounts, passwords, codes, customer data, or private company information were used.
 
 ## Completed practice
 
@@ -15,26 +12,29 @@ private company information were used.
 - 8 Microsoft 365 screen-practice screens
 - 48 Level 3 study pieces
 - 12 Level 3 labs, including a capstone security incident
+- 36 Support Engineer practice labs: SQL, Linux, APIs/SSO, cloud/Docker, networking/security, capstone (December 2026)
 
 ## Skills practiced
 
 - Support tickets, clear questions, ticket notes, priority, and escalation
 - Locked accounts and safe password-reset steps
 - Scam and phishing email checks
-- Microsoft 365 basics: Outlook, Teams, OneDrive, SharePoint,
-  Active users, licenses, shared mailboxes, and permissions
-- Windows services, Event Viewer clues, slow-computer checks,
-  disk space, user profiles, and safe PowerShell looking commands
+- Microsoft 365 basics: Outlook, Teams, OneDrive, SharePoint, Active users, licenses, shared mailboxes, and permissions
+- Windows services, Event Viewer clues, slow-computer checks, disk space, user profiles, and safe PowerShell looking commands
 - IP address, DHCP, DNS, gateway, ping, VLAN, and VPN basics
 - Intune enrollment, sync, compliance, updates, and app assignment
-- Identity compromise, risky sign-ins, session revocation,
-  hidden mailbox rules, and MFA safety
+- Identity compromise, risky sign-ins, session revocation, hidden mailbox rules, and MFA safety
 - SPF, DKIM, DMARC, message trace, and mail-flow troubleshooting
 - Defender isolation and lost-device containment
 - Server services, backups, restore tests, RAID, RPO, and RTO
 - Cloud sharing permissions, DLP, retention, and legal hold
 - Vulnerability patching, hardening, and audit logs
 - Major-incident updates, vendor escalation, and knowledge base writing
+- SQL basics: SELECT, WHERE, COUNT, JOIN, indexes, backups
+- Linux looking commands: pwd, ls, cd, cat, grep, tail, ps, df, permissions, SSH
+- APIs, HTTP status codes, SSO/SAML, API keys, 2FA
+- Cloud, Docker, Kubernetes basics, monitoring, deploys and rollback, uptime/SLA
+- DNS, HTTPS certificates, VPN, ports/firewall, least privilege
 
 ## Safety rules used in every lab
 
